@@ -1,0 +1,60 @@
+{
+  "schema": 3,
+  "cdnBase": "https://maxplay-catalog.nawaz1ops.workers.dev",
+  "cdnVersion": 175,
+  "configVersion": 1,
+  "syncVersion": "2.6.0.429",
+  "totalTitles": 565,
+  "totalBuckets": 16,
+  "shardSize": 5000,
+  "updatedAt": "2026-12-10T17:26:17.376Z",
+  "configBundleFile": "/catalog/config_bundle.json",
+  "configBundleHash": "6177d73c753f",
+  "configVersions": {
+    "bannersVersion": 182,
+    "categoriesVersion": 1,
+    "rowsVersion": 23,
+    "screensCatsVersion": 22,
+    "searchVersion": 1,
+    "eventsVersion": 1,
+    "generalVersion": 1,
+    "updateVersion": 1,
+    "legalVersion": 1,
+    "avatarPresetsVersion": 1,
+    "messagesVersion": 1
+  },
+  "shards": [
+    {
+      "id": "shard_000",
+      "file": "/catalog/cards/shard_000.json",
+      "count": 565,
+      "hash": "a7b56f5cfa26"
+    }
+  ],
+  "deltas": [],
+  "deletedIds": {
+    "stranger-things-s5": "2026-12-08T15:45:06.771Z",
+    "solo-leveling-arise": "2026-12-08T15:45:15.690Z",
+    "dune-part-two": "2026-12-08T15:41:00.296Z",
+    "content-1791819518216": "2026-12-08T15:45:45.474Z",
+    "one-piece-egghead": "2026-12-08T15:41:34.698Z",
+    "breaking-bad-remastered": "2026-12-08T15:45:45.474Z",
+    "content-1796314916520": "2026-12-08T15:38:37.986Z",
+    "content-1792163015636": "2026-12-08T15:43:57.360Z",
+    "content-1791711078373": "2026-12-08T15:45:15.489Z",
+    "content-1792322364868": "2026-12-08T15:44:11.992Z",
+    "content-1796313885096": "2026-12-08T15:38:43.201Z",
+    "content-1792863586477": "2026-12-08T15:44:55.378Z",
+    "jujutsu-kaisen-s3": "2026-12-08T15:45:29.565Z",
+    "content-1792078257631": "2026-12-08T15:44:55.209Z",
+    "avatar-way-of-water": "2026-12-08T15:43:33.436Z",
+    "chainsaw-man-reze": "2026-12-08T15:45:31.393Z",
+    "content-1792323177100": "2026-12-08T15:44:47.111Z",
+    "content-1792323984651": "2026-12-08T15:44:55.209Z",
+    "naruto-shippuden-classic": "2026-12-08T15:40:23.346Z",
+    "content-1796492681070": "2026-12-05T17:49:21.071Z",
+    "content-1793380188694": "2026-12-08T15:45:10.954Z",
+    "content-1793383031895": "2026-12-08T15:44:55.409Z",
+    "content-1792321670071": "2026-12-08T15:44:11.762Z"
+  }
+}

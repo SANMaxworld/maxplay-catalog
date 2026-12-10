@@ -3,13 +3,13 @@
   "cdnBase": "https://maxplay-catalog.nawaz1ops.workers.dev",
   "cdnVersion": 175,
   "configVersion": 1,
-  "syncVersion": "2.6.0.429",
+  "syncVersion": "2.6.0.430",
   "totalTitles": 565,
   "totalBuckets": 16,
   "shardSize": 5000,
-  "updatedAt": "2026-12-10T17:26:17.376Z",
+  "updatedAt": "2026-12-10T18:08:06.348Z",
   "configBundleFile": "/catalog/config_bundle.json",
-  "configBundleHash": "6177d73c753f",
+  "configBundleHash": "aecd01f0d667",
   "configVersions": {
     "bannersVersion": 182,
     "categoriesVersion": 1,
@@ -28,7 +28,7 @@
       "id": "shard_000",
       "file": "/catalog/cards/shard_000.json",
       "count": 565,
-      "hash": "a7b56f5cfa26"
+      "hash": "f87f5891d183"
     }
   ],
   "deltas": [],

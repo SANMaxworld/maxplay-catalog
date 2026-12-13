@@ -266,7 +266,10 @@ export default {
         const contentId = String(body.contentId || '').trim();
         const userId = String(body.userId || '').trim();
         const username = String(body.username || 'MaxPlay User').trim().slice(0, 80);
-        const avatarUrl = String(body.avatarUrl || '').trim().slice(0, 500);
+        const rawAv = String(body.avatarUrl || '').trim();
+        const avatarUrl = rawAv.startsWith('data:image/')
+          ? (rawAv.length <= 120000 ? rawAv : '')
+          : rawAv.slice(0, 2000);
         const text = String(body.text || '').trim().slice(0, 2000);
         if (!contentId || !userId || !text) {
           return jsonResponse({ ok: false, error: 'contentId, userId and text are required' }, 400);
@@ -313,7 +316,10 @@ export default {
         const commentId = String(body.commentId || '').trim();
         const userId = String(body.userId || '').trim();
         const username = String(body.username || 'MaxPlay User').trim().slice(0, 80);
-        const avatarUrl = String(body.avatarUrl || '').trim().slice(0, 500);
+        const rawAv = String(body.avatarUrl || '').trim();
+        const avatarUrl = rawAv.startsWith('data:image/')
+          ? (rawAv.length <= 120000 ? rawAv : '')
+          : rawAv.slice(0, 2000);
         const replyToUsername = body.replyToUsername ? String(body.replyToUsername).trim().slice(0, 80) : undefined;
         const text = String(body.text || '').trim().slice(0, 1500);
         if (!contentId || !commentId || !userId || !text) {

@@ -1,7 +1,16 @@
 {
   "name": "maxplay-catalog",
+  "main": "src/worker.js",
   "compatibility_date": "2026-12-10",
   "assets": {
-    "directory": "./public"
-  }
+    "directory": "./public",
+    "binding": "ASSETS"
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "maxplay-db",
+      "database_id": "5786cffe-d772-4cc0-aa07-c3bb42064edb"
+    }
+  ]
 }

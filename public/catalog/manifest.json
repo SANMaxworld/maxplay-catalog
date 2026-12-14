@@ -1,13 +1,13 @@
 {
   "schema": 3,
   "cdnBase": "https://maxplay-catalog.nawaz1ops.workers.dev",
-  "cdnVersion": 181,
+  "cdnVersion": 182,
   "configVersion": 3,
-  "syncVersion": "2.6.0.437",
-  "totalTitles": 1806,
-  "totalBuckets": 35,
+  "syncVersion": "2.6.0.438",
+  "totalTitles": 2306,
+  "totalBuckets": 40,
   "shardSize": 5000,
-  "updatedAt": "2026-12-14T14:29:30.122Z",
+  "updatedAt": "2026-12-14T14:30:45.985Z",
   "configBundleFile": "/catalog/config_bundle.json",
   "configBundleHash": "7492b22a14ce",
   "configVersions": {
@@ -27,8 +27,8 @@
     {
       "id": "shard_000",
       "file": "/catalog/cards/shard_000.json",
-      "count": 1806,
-      "hash": "519d1cfe68ac"
+      "count": 2306,
+      "hash": "a0fd95a491e1"
     }
   ],
   "deltas": [
@@ -71,6 +71,14 @@
       "upsertCount": 500,
       "deleteCount": 0,
       "ts": "2026-12-14T14:29:30.122Z"
+    },
+    {
+      "cdnVersion": 182,
+      "fromVersion": 181,
+      "file": "/catalog/deltas/delta_00182.json",
+      "upsertCount": 500,
+      "deleteCount": 0,
+      "ts": "2026-12-14T14:30:45.985Z"
     }
   ],
   "deletedIds": {

@@ -1,13 +1,13 @@
 {
   "schema": 3,
   "cdnBase": "https://maxplay-catalog.nawaz1ops.workers.dev",
-  "cdnVersion": 189,
+  "cdnVersion": 190,
   "configVersion": 3,
-  "syncVersion": "2.6.0.445",
-  "totalTitles": 3809,
+  "syncVersion": "2.6.0.446",
+  "totalTitles": 3808,
   "totalBuckets": 91,
   "shardSize": 5000,
-  "updatedAt": "2026-12-18T12:28:34.315Z",
+  "updatedAt": "2026-12-18T12:31:13.377Z",
   "configBundleFile": "/catalog/config_bundle.json",
   "configBundleHash": "7492b22a14ce",
   "configVersions": {
@@ -27,8 +27,8 @@
     {
       "id": "shard_000",
       "file": "/catalog/cards/shard_000.json",
-      "count": 3809,
-      "hash": "5ae7d7790dd8"
+      "count": 3808,
+      "hash": "b1198255f7b4"
     }
   ],
   "deltas": [
@@ -135,6 +135,14 @@
       "upsertCount": 1,
       "deleteCount": 0,
       "ts": "2026-12-18T12:28:34.315Z"
+    },
+    {
+      "cdnVersion": 190,
+      "fromVersion": 189,
+      "file": "/catalog/deltas/delta_00190.json",
+      "upsertCount": 0,
+      "deleteCount": 1,
+      "ts": "2026-12-18T12:31:13.377Z"
     }
   ],
   "deletedIds": {
@@ -169,6 +177,7 @@
     "content-ds-hashira": "2026-12-14T10:28:30.976Z",
     "content-jjk-shibuya": "2026-12-14T10:28:30.976Z",
     "content-sl-s2": "2026-12-14T10:28:30.976Z",
-    "content-1795706061450": "2026-12-14T10:28:30.976Z"
+    "content-1795706061450": "2026-12-14T10:28:30.976Z",
+    "content-1797587850279": "2026-12-18T12:31:13.377Z"
   }
 }
